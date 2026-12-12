@@ -24,18 +24,23 @@ const TeacherInfoSection = () => {
     },
     {
       name: "Bablu Yadav",
-      degree: "MA, B.Ed",
+      degree: "M.A., B.Ed",
       designation: "Assistant Teacher",
     },
     {
       name: "Arpita Chakraborty",
-      degree: "BA, D.El.Ed.",
+      degree: "B.A., D.El.Ed.",
       designation: "Assistant Teacher",
     },
     {
       name: "Swarnali Chowdhury",
-      degree: "MA, D.El.Ed.",
+      degree: "M.A., D.El.Ed.",
       designation: "Assistant Teacher",
+    },
+    {
+      name: "Payel Dey",
+      degree: "B.A.",
+      designation: "Assistant Teacher (Art & craft / Music)",
     },
   ];
 
