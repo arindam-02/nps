@@ -26,11 +26,11 @@ const Hero = () => {
             <div
               className="slider-item"
               style={{
-                backgroundImage: "url(/assets/images/banner_image.PNG)",
+                backgroundImage: "url(/assets/images/img1.jpeg)",
                 height: "60vh",
-                backgroundSize: "tile",
-                backgroundPosition: "top",
-                paddingBottom: "250px",
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                // paddingBottom: "250px",
               }}
             >
               <div className="overlay"></div>
@@ -64,7 +64,7 @@ const Hero = () => {
             <div
               className="slider-item"
               style={{
-                backgroundImage: "url(/assets/images/bg_101.jpeg)",
+                backgroundImage: "url(/assets/images/img3.jpeg)",
                 height: "60vh",
                 backgroundSize: "cover",
                 backgroundPosition: "center",
